@@ -10,4 +10,12 @@ public class Menu
     {
         _items[key] = (description, action);
     }
+
+    public void Show()
+    {
+        foreach (var item in _items)
+        {
+            Console.WriteLine($"{item.Key}: {item.Value.description}");
+        }
+    }
 }
